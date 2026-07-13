@@ -1,0 +1,30 @@
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff4d88,#7b2cbf);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+.hero{padding:40px}
+h1{font-size:3rem;animation:pulse 1.5s infinite}
+.slider img{
+width:90%;
+max-width:500px;
+border-radius:20px;
+box-shadow:0 0 20px white;
+}
+.letter{
+width:90%;
+max-width:800px;
+margin:30px auto;
+background:rgba(255,255,255,.15);
+padding:20px;
+border-radius:20px;
+line-height:1.8;
+backdrop-filter:blur(8px);
+}
+audio{position:fixed;top:10px;right:10px}
+@keyframes pulse{
+50%{transform:scale(1.05)}
+}
